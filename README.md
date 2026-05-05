@@ -51,4 +51,4 @@ pip install tensorflow numpy opencv-python matplotlib scikit-learn
 
 ## Course
 
-CSE428 — Computer Vision, BRACU
+CSE428 — Image Processing, BRACU
